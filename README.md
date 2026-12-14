@@ -30,9 +30,8 @@ Instructions for starting a new workspace in All of Us (AoU)
     6. print(dataset_str)
     7. workspace_bucket = f"gs://cloned-mybucket{project_id}"
     8. os.environ["WORKSPACE_BUCKET"] = workspace_bucket
-    9. # Set environment variable
-    10. os.environ['WORKSPACE_CDR'] = dataset_str
-    11. CDR_version = os.getenv("WORKSPACE_CDR")
-    12. dataset = %env WORKSPACE_CDR
+    9. os.environ['WORKSPACE_CDR'] = dataset_str
+    10. CDR_version = os.getenv("WORKSPACE_CDR")
+    11. dataset = %env WORKSPACE_CDR
  
 
