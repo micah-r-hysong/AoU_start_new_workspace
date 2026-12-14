@@ -21,5 +21,18 @@ Instructions for starting a new workspace in All of Us (AoU)
     7. Select data of interest. Click apply
     8. Copy Queries for the cohort with Jupyter or R
     9. Paste into notebook
+9. In the new notebook, at the top, load in environmental variables.
+    1. project_id = os.environ.get('GOOGLE_CLOUD_PROJECT')
+    2. print(project_id)
+    3. dataset_id='C2024Q3R9'#Manually set to match 
+    4. dataset=!wb resolve --id {dataset_id}
+    5. dataset_str = dataset[0]
+    6. print(dataset_str)
+    7. workspace_bucket = f"gs://cloned-mybucket{project_id}"
+    8. os.environ["WORKSPACE_BUCKET"] = workspace_bucket
+    9. # Set environment variable
+    10. os.environ['WORKSPACE_CDR'] = dataset_str
+    11. CDR_version = os.getenv("WORKSPACE_CDR")
+    12. dataset = %env WORKSPACE_CDR
  
 
