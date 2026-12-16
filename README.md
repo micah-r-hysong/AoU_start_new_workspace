@@ -21,7 +21,7 @@ Instructions for starting a new workspace in All of Us (AoU)
     7. Select data of interest. Click apply
     8. Copy Queries for the cohort with Jupyter or R
     9. Paste into notebook
-9. In the new notebook, at the top, load in environmental variables.
+9. In the new notebook, at the top, load in environmental variables (python).
     1. project_id = os.environ.get('GOOGLE_CLOUD_PROJECT')
     2. print(project_id)
     3. dataset_id='C2024Q3R9'#Manually set to match 
